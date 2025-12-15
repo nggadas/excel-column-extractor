@@ -18,7 +18,7 @@ EXCEL_FILE_PATH = EXCEL_DOCS_PATH.joinpath('example.xlsx')
 CSV_FILE_PATH = EXTRACTED_DOCS_PATH.joinpath('example.csv')
 
 # Define the columns you want to extract (case-sensitive!)
-# e.g. ['col1', 'col2']
+# e.g. ['column1', 'column2']
 columns_to_extract = []
 
 try:

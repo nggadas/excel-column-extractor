@@ -97,6 +97,68 @@ python main.py
 
 ---
 
+## How to Customize the Script
+
+The script allows you to define:
+
+1. **Path to your Excel file**.
+2. **Output path for the CSV file**.
+3. **Columns you want to extract** (case-sensitive).
+
+### Define the Path to Your Excel File
+
+The Excel file is read from the `exceldocs` folder. You can specify the exact file name and path here:
+
+```python
+EXCEL_FILE_PATH = EXCEL_DOCS_PATH.joinpath('example.xlsx')
+```
+
+**Instructions:**
+
+* Replace `'example.xlsx'` with the name of your Excel file. Make sure the file is placed in the `exceldocs` folder.
+* Example:
+
+  ```python
+  EXCEL_FILE_PATH = EXCEL_DOCS_PATH.joinpath('data.xlsx')
+  ```
+
+### Define the Output CSV File Name
+
+The extracted data will be saved as a CSV file in the `extracted` folder. You can specify the output file name here:
+
+```python
+CSV_FILE_PATH = EXTRACTED_DOCS_PATH.joinpath('example.csv')
+```
+
+**Instructions:**
+
+* Replace `'example.csv'` with your desired output CSV file name.
+* Example:
+
+  ```python
+  CSV_FILE_PATH = EXTRACTED_DOCS_PATH.joinpath('extracted_data.csv')
+  ```
+
+### Define the Columns You Want to Extract
+
+Specify the exact columns you want to extract from your Excel file. The column names are **case-sensitive**.
+
+```python
+columns_to_extract = ['Column1', 'Column2', 'Column3']
+```
+
+**Instructions:**
+
+* Replace `['Column1', 'Column2', 'Column3']` with the actual columns from your Excel file that you want to extract.
+* Example:
+
+  ```python
+  columns_to_extract = ['Name', 'Email', 'Phone']
+  ```
+* Ensure that the column names exactly match those in the Excel file, including capitalization.
+
+---
+
 ## How the Script Works
 
 1. **Reads the Excel file** (`example.xlsx`) from the `exceldocs` folder.
